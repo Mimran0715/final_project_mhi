@@ -1,6 +1,5 @@
 
 Name: Maleeha Imran
-gID: mimran33
 
 Instructions for Final MHI Activity Classification Project Submission:
 
